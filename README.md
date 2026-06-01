@@ -43,9 +43,6 @@ Revenue exceeds 2.2M, indicating strong performance
 The gap between average and highest sale highlights high-value transactions
 Sales distribution varies significantly across regions
 
-How to Use
-git clone https://github.com/your-username/super-store-analysis.git
-hen:
 
 Open the Excel file
 Explore raw data and dashboard (Sheet 4)
